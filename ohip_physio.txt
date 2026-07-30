@@ -1,0 +1,1668 @@
+[
+    {
+        "name": "Focus Physiotherapy (York) Inc.",
+        "address": "11-2007 Lawrence Ave West, York, ON M9V 3V1",
+        "lat": 43.7001921,
+        "lng": -79.5092915,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Physiotherapy - Hamilton Main East",
+        "address": "5-1440 Main Street East, Hamilton, ON L8K 6M3",
+        "lat": 43.2405288,
+        "lng": -79.8103238,
+        "rating": 4.0
+    },
+    {
+        "name": "Centerpoint Medical Centre",
+        "address": "8-3585 Keele Street, North York, ON M3J 3H5",
+        "lat": 43.7497289,
+        "lng": -79.4874346,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Victoria Physiotherapy",
+        "address": "L2-414 Victoria Avenue North, Hamilton, ON L8L 5G8",
+        "lat": 43.2654467,
+        "lng": -79.8511472,
+        "rating": 4.0
+    },
+    {
+        "name": "Professional Physiotherapy Centre",
+        "address": "202-2100 Lawrence Avenue West, York, ON M9N 3W3",
+        "lat": 43.69977,
+        "lng": -79.51881,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Six Points Physiotherapy",
+        "address": "106-5468 Dundas Street West, Etobicoke, ON M9B 6E3",
+        "lat": 43.6328124,
+        "lng": -79.544639,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Physiotherapy - Hamilton Mohawk",
+        "address": "3-210 Mohawk Road East, Hamilton, ON L9A 2H6",
+        "lat": 43.2232138,
+        "lng": -79.8592888,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Midland Physiotherapy",
+        "address": "1-375 William Street, Midland, ON L4R 2S4",
+        "lat": 44.7525523,
+        "lng": -79.8720605,
+        "rating": 4.0
+    },
+    {
+        "name": "Physiotherapy Rehabilitation Centre",
+        "address": "17 Vaughan Road, Welland, ON L3B 5Z7",
+        "lat": 42.965053,
+        "lng": -79.262847,
+        "rating": 4.0
+    },
+    {
+        "name": "Physiotherapy Associates",
+        "address": "45/47 Laird Drive, Toronto, ON M4H 1B6",
+        "lat": 43.7055814,
+        "lng": -79.3615506,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy Hamilton Mountain",
+        "address": "520 Upper Sherman Avenue, Hamilton, ON L8V 3L8",
+        "lat": 43.2325015,
+        "lng": -79.8473056,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Physiotherapy - Scarborough",
+        "address": "3481 Kingston Road, Scarborough, ON M1M 1R4",
+        "lat": 43.7382344,
+        "lng": -79.2172719,
+        "rating": 4.0
+    },
+    {
+        "name": "Community Physiotherapy Clinic",
+        "address": "1308 Queen Street East, Unit 1, Toronto, ON M4L 1C5",
+        "lat": 43.6639393,
+        "lng": -79.3277577,
+        "rating": 4.0
+    },
+    {
+        "name": "Willowdale Physiotherapy Clinic",
+        "address": "225-6228 Yonge Street, North York, ON M2M 3X4",
+        "lat": 43.79585,
+        "lng": -79.42165,
+        "rating": 4.0
+    },
+    {
+        "name": "Stouffville Physiotherapy Clinic",
+        "address": "103-37 Sandiford Drive, Stouffville, ON L4A 3Z2",
+        "lat": 43.96211,
+        "lng": -79.2692585,
+        "rating": 4.0
+    },
+    {
+        "name": "Kings Professional Physiotherapy Clinic",
+        "address": "1206 King Street West, Toronto, ON M6K 1G4",
+        "lat": 43.6389918,
+        "lng": -79.4277332,
+        "rating": 4.0
+    },
+    {
+        "name": "Humber Physiotherapy Services",
+        "address": "106-1436 Royal York Road, Etobicoke, ON M9P 3A9",
+        "lat": 43.6854828,
+        "lng": -79.528454,
+        "rating": 4.0
+    },
+    {
+        "name": "Bluewater Physiotherapy Clinic",
+        "address": "145 Saddler Street East, Box 1180, Durham, ON N0G 1R0",
+        "lat": 44.1743381,
+        "lng": -80.8171615,
+        "rating": 4.0
+    },
+    {
+        "name": "Advanced Rehabilitation Centres",
+        "address": "202-2425 Tecumseh Road East, Windsor, ON N8W 1E6",
+        "lat": 42.3114059,
+        "lng": -82.9471807,
+        "rating": 4.0
+    },
+    {
+        "name": "Scott Physiotherapy Clinic",
+        "address": "35 Morrell Street, Brantford, ON N3T 4J3",
+        "lat": 43.1421916,
+        "lng": -80.2898106,
+        "rating": 4.0
+    },
+    {
+        "name": "CBI Health Centre-Brantford West",
+        "address": "325 West Street, Suite 300, Building A, Brantford, ON N3R 3V6",
+        "lat": 43.1530631,
+        "lng": -80.2596278,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Physiotherapy - Woodbridge",
+        "address": "100-4500 Highway 7, Woodbridge, ON L4L 4Y7",
+        "lat": 43.784525,
+        "lng": -79.5738522,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy Carlingwood Mall",
+        "address": "12-2121 Carling Avenue, Entrance 6, Ottawa, ON K2A 1H2",
+        "lat": 45.3720394,
+        "lng": -75.7661816,
+        "rating": 4.0
+    },
+    {
+        "name": "St. George Physiotherapy Clinic",
+        "address": "1202-180 Bloor Street West, Toronto, ON M5S 2V6",
+        "lat": 43.6688559,
+        "lng": -79.3949723,
+        "rating": 4.0
+    },
+    {
+        "name": "Novo Healthnet Limited",
+        "address": "8 Glen Watford Dr G3-G5, Scarborough, ON M1S 2C1",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Windsor Physiotherapy Services",
+        "address": "13278 Tecumseh Road East, Suite 200, Tecumseh, ON N8N 3T6",
+        "lat": 42.3118515,
+        "lng": -82.8961744,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Four Seasons Physiotherapy",
+        "address": "203-16 Four Seasons Place, Etobicoke, ON M9B 6E5",
+        "lat": 43.6478453,
+        "lng": -79.5607368,
+        "rating": 4.0
+    },
+    {
+        "name": "Central Park Physiotherapy Centre",
+        "address": "455 Simcoe Steet South, Oshawa, ON L1H 4J7",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Canadian Physiotherapy Centre",
+        "address": "2967 Sheppard Avenue East, Scarborough, ON M1T 3J5",
+        "lat": 43.77575,
+        "lng": -79.31953,
+        "rating": 4.0
+    },
+    {
+        "name": "North East Physiotherapy",
+        "address": "137 Willowdale Avenue, Toronto, ON M2N 4Y3",
+        "lat": 43.7654991,
+        "lng": -79.4001335,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Physiotherapy - Toronto Bathurst",
+        "address": "6-1500 Bathurst Street, Toronto, ON M5P 3L3",
+        "lat": 43.6842306,
+        "lng": -79.4190539,
+        "rating": 4.0
+    },
+    {
+        "name": "Quinte Physiotherapy Clinic",
+        "address": "77 College Street West, Belleville, ON K8P 2G3",
+        "lat": 44.1755287,
+        "lng": -77.3954032,
+        "rating": 4.0
+    },
+    {
+        "name": "Durham Physiotherapy Clinic",
+        "address": "105-420 Green St, Whitby, ON L1N 8R1",
+        "lat": 43.8767404,
+        "lng": -78.9396282,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Main and Gerrard Physiotherapy",
+        "address": "192 Main Street, Toronto, ON M4E 2W1",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - North Brampton Physiotherapy",
+        "address": "306-36 Vodden Street, Brampton, ON L6V 4H4",
+        "lat": 43.6964849,
+        "lng": -79.7656384,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Barrie Physiotherapy",
+        "address": "106-15 Gallie Court, Barrie, ON L4M 7G1",
+        "lat": 44.4160857,
+        "lng": -79.65905,
+        "rating": 4.0
+    },
+    {
+        "name": "London Physical Therapy Clinic",
+        "address": "455-1105 Wellington Rd., London, ON N6E 1V4",
+        "lat": 42.931224,
+        "lng": -81.2263149,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy North Bramalea",
+        "address": "302-9780 Bramalea Road, Brampton, ON L6S 2P1",
+        "lat": 43.7382509,
+        "lng": -79.7367131,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Flamborough Physiotherapy",
+        "address": "5-80 Hamilton Street North, Waterdown, ON L8B 0G8",
+        "lat": 43.3380875,
+        "lng": -79.9051807,
+        "rating": 4.0
+    },
+    {
+        "name": "Scarborough North Physiotherapy Clinic",
+        "address": "407-3443 Finch Avenue East, Scarborough, ON M1W 2S1",
+        "lat": 43.7971125,
+        "lng": -79.3126345,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Cornwall Physiotherapy",
+        "address": "17373 South Branch Road, Cornwall, ON K6K 1T3",
+        "lat": 45.0631179,
+        "lng": -74.7640309,
+        "rating": 4.0
+    },
+    {
+        "name": "Promed Physiotherapy & Rehabilitation Centre",
+        "address": "119-1315 Finch Avenue West, North York, ON M3J 2G6",
+        "lat": 43.76353,
+        "lng": -79.48923,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy Central Scarborough",
+        "address": "14-2155 Lawrence Avenue East, Scarborough, ON M1R 5G9",
+        "lat": 43.7468835,
+        "lng": -79.2853178,
+        "rating": 4.0
+    },
+    {
+        "name": "Grand River Physiotherapy",
+        "address": "1-39 Grand Avenue North, Cambridge, ON N1S 2K7",
+        "lat": 43.3599743,
+        "lng": -80.31757,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Sarnia Physiotherapy",
+        "address": "3-460 Christina Street North, Sarnia, ON N7T 5W4",
+        "lat": 42.977842,
+        "lng": -82.4045083,
+        "rating": 4.0
+    },
+    {
+        "name": "Uptown Physiotherapy Clinic",
+        "address": "960 Tecumseh Road East, Windsor, ON N8X 2S6",
+        "lat": 42.2981463,
+        "lng": -83.0162724,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Dufferin & Castlefield",
+        "address": "3-2700 Dufferin Street, Toronto, ON M6B 4J3",
+        "lat": 43.7022809,
+        "lng": -79.4522821,
+        "rating": 4.0
+    },
+    {
+        "name": "Shelton Physiotherapy Associates",
+        "address": "2240 Eglinton Avenue West, Toronto, ON M6E 2L3",
+        "lat": 43.69314,
+        "lng": -79.46247,
+        "rating": 4.0
+    },
+    {
+        "name": "Physical Therapy Services",
+        "address": "109-484 Church Street, Toronto, ON M4Y 2C7",
+        "lat": 43.6665626,
+        "lng": -79.3814392,
+        "rating": 4.0
+    },
+    {
+        "name": "West End Physiotherapy Clinic",
+        "address": "10 Ewen Road, Hamilton, ON L8S 3C4",
+        "lat": 43.2572067,
+        "lng": -79.9322029,
+        "rating": 4.0
+    },
+    {
+        "name": "Focus Physiotherapy (Bolton) Inc.",
+        "address": "207-170 McEwan Drive, Bolton, ON L7E 4C8",
+        "lat": 43.8617074,
+        "lng": -79.7125676,
+        "rating": 4.0
+    },
+    {
+        "name": "In-Form Physiotherapy & Rehabilitation Centre",
+        "address": "3-8348 Islington Avenue, Woodbridge, ON L4L 1W8",
+        "lat": 43.7968903,
+        "lng": -79.5848658,
+        "rating": 4.0
+    },
+    {
+        "name": "Focus Physiotherapy (Brampton) Inc.",
+        "address": "12A-10035 Hurontario Street, Brampton, ON L6Z 0E6",
+        "lat": 43.7067048,
+        "lng": -79.7871413,
+        "rating": 4.0
+    },
+    {
+        "name": "New Motion Physio and Sports Rehab",
+        "address": "2-125 Father Tobin Road, Brampton, ON L6R 0W9",
+        "lat": 43.7718434,
+        "lng": -79.7552771,
+        "rating": 4.0
+    },
+    {
+        "name": "Goreway Physiotherapy and Rehabilitation Centre Inc.",
+        "address": "20-7330 Goreway Drive, Mississauga, ON L4T 4J2",
+        "lat": 43.7203496,
+        "lng": -79.6411591,
+        "rating": 4.0
+    },
+    {
+        "name": "Barraco Physiotherapy and Wellness",
+        "address": "204 Talbot Street West, Leamington, ON N8H 1P1",
+        "lat": 42.0492365,
+        "lng": -82.6151473,
+        "rating": 4.0
+    },
+    {
+        "name": "Chatham Physiotherapy Clinic",
+        "address": "20 Emma Street, Building B, Chatham, ON N5L 5K5",
+        "lat": 42.4071798,
+        "lng": -82.190527,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Chatham Physiotherapy",
+        "address": "372A Lacroix Street, Chatham, ON N7M 2W3",
+        "lat": 42.3900672,
+        "lng": -82.1790413,
+        "rating": 4.0
+    },
+    {
+        "name": "Talbot Trail Physiotherapy Blenheim",
+        "address": "110 Talbot Street West, Blenheim, ON N0P 1A0",
+        "lat": 42.3329074,
+        "lng": -81.9992894,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Petrolia Physiotherapy",
+        "address": "3-4119 Petrolia Line, Petrolia, ON N0N 1R0",
+        "lat": 42.8819025,
+        "lng": -82.1517895,
+        "rating": 4.0
+    },
+    {
+        "name": "Active Care Physiotherapy Inc.",
+        "address": "29 Noxon Street, Ingersoll, ON N5C 1B8",
+        "lat": 43.0317196,
+        "lng": -80.8759392,
+        "rating": 4.0
+    },
+    {
+        "name": "Closing the Gap Healthcare",
+        "address": "1450 1st Ave W, Owen Sound, ON N4K 6W2",
+        "lat": 44.5770741,
+        "lng": -80.9452061,
+        "rating": 4.0
+    },
+    {
+        "name": "CBI Health Centre-London Dundas E",
+        "address": "1657 Dundas Street East, London, ON N5W 3C6",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Closing the Gap Healthcare Group - St. Thomas",
+        "address": "116-10 Mondamin Street, St. Thomas, ON N5P 2V1",
+        "lat": 42.7798577,
+        "lng": -81.1930447,
+        "rating": 4.0
+    },
+    {
+        "name": "Shyft The Physiotherapy Group",
+        "address": "E-310 Wellington Road South, London, ON N6C 4P4",
+        "lat": 42.9074367,
+        "lng": -81.206584,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Physiotherapy - Four Corners",
+        "address": "202-2009 Long Lake Road, Sudbury, ON P3E 6C3",
+        "lat": 46.4510007,
+        "lng": -81.0031769,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Physiotherapy - Lasalle",
+        "address": "205-1122 Lasalle Boulevard, Sudbury, ON P3E 1Y4",
+        "lat": 46.52237,
+        "lng": -80.9538758,
+        "rating": 4.0
+    },
+    {
+        "name": "Quattro Health & Performance",
+        "address": "267 Fanshawe Park Road West, London, ON N6G 5A9",
+        "lat": 43.0222558,
+        "lng": -81.2979938,
+        "rating": 4.0
+    },
+    {
+        "name": "Rehab Plus Rehabilitation & Fitness Centre",
+        "address": "181 Dale Avenue, Timmins, ON P4N 1M3",
+        "lat": 48.4683571,
+        "lng": -81.3300346,
+        "rating": 4.0
+    },
+    {
+        "name": "Russett Rehabilitation",
+        "address": "26 Thames Road East, Exeter, ON N0M 1S3",
+        "lat": 43.3620125,
+        "lng": -81.4824575,
+        "rating": 4.0
+    },
+    {
+        "name": "Symetrics",
+        "address": "510 Main Street East, North Bay, ON P1B 1B8",
+        "lat": 46.3084078,
+        "lng": -79.4622518,
+        "rating": 4.0
+    },
+    {
+        "name": "Timmins Physiotherapy",
+        "address": "18 Pine Street South, Timmins, ON P4N 2J8",
+        "lat": 48.4756924,
+        "lng": -81.3282029,
+        "rating": 4.0
+    },
+    {
+        "name": "Closing the Gap Healthcare Group - Barrie",
+        "address": "507-80 Bradford Street, Barrie, ON L4N 6S7",
+        "lat": 44.383918,
+        "lng": -79.6962149,
+        "rating": 4.0
+    },
+    {
+        "name": "Closing the Gap Healthcare Group - Muskoka",
+        "address": "202-395 Centre Street North, Huntsville, ON P1H 2P9",
+        "lat": 45.3320388,
+        "lng": -79.2234375,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Collingwood Sport Medicine & Rehabilitation Centre",
+        "address": "105-10 Keith Avenue, Collingwood, ON L9Y 0W5",
+        "lat": 44.5096003,
+        "lng": -80.2408746,
+        "rating": 4.0
+    },
+    {
+        "name": "Fairway Physiotherapy & Sports Injury Clinic",
+        "address": "4-620 Arthur Street West, Thunder Bay, ON P7E 5R8",
+        "lat": 48.3808938,
+        "lng": -89.2990271,
+        "rating": 4.0
+    },
+    {
+        "name": "Physiotherapy Alliance",
+        "address": "1- 10 Waterloo Street, New Hamburg, ON N3A 1V5",
+        "lat": 43.3890087,
+        "lng": -80.710482,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy",
+        "address": "649 Scottsdale Drive, Lower Level 1, Guelph, ON N1G 4T7",
+        "lat": 43.514124,
+        "lng": -80.237582,
+        "rating": 4.0
+    },
+    {
+        "name": "South Coast Physiotherapy",
+        "address": "305-216 West Street, Simcoe, ON N3Y 1S8",
+        "lat": 42.8350625,
+        "lng": -80.3108332,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy Burlington Advance",
+        "address": "1 & 2-1450 Headon Road, Burlington, ON L7M 3Z5",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Dunnville Physiotherapy",
+        "address": "420 Lock Street West, Dunnville, ON N1A 1V6",
+        "lat": 42.9072354,
+        "lng": -79.6311667,
+        "rating": 4.0
+    },
+    {
+        "name": "Haldimand Physiotherapy Centre",
+        "address": "102-146 Forfar Street West, Caledonia, ON N3W 1J3",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Kneaded Care Inc.",
+        "address": "102-174 Stanley Street, Brantford, ON N3S 7S3",
+        "lat": 43.1472985,
+        "lng": -80.243286,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Physiotherapy - Fonthill",
+        "address": "6-209 Highway #20 East, Fonthill, ON L0S 1E6",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Niagara Physiotherapy and Sport Clinic",
+        "address": "1517 Niagara Stone Road, Hwy 55\\nPO Box 794, Virgil, ON L0S 1T0",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "The Clinic on Elm",
+        "address": "380 Elm Street, Port Colborne, ON L3K 4P2",
+        "lat": 42.8894926,
+        "lng": -79.254975,
+        "rating": 4.0
+    },
+    {
+        "name": "Perth Physiotherapy & Wellness Centre",
+        "address": "1861 Rogers Road, Perth, ON K7H 0B2",
+        "lat": 44.8953229,
+        "lng": -76.2532803,
+        "rating": 4.0
+    },
+    {
+        "name": "RehabWell Physiotherapy",
+        "address": "1-2779 Rutledge Road, Sydenham, ON K0H 2T0",
+        "lat": 44.4072072,
+        "lng": -76.5871913,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Blackburn & Taylor Kidd",
+        "address": "12-790 Blackburn Mews, Kingston, ON K7P 2N6",
+        "lat": 44.2511022,
+        "lng": -76.5709653,
+        "rating": 4.0
+    },
+    {
+        "name": "Physiotherapy Kingston and Spinal Rehab Centre",
+        "address": "7 - 1469 Princess Street, Kingston, ON K7M 3E9",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Seaway Physiotherapy Centre",
+        "address": "102 Centre Street, Prescott, ON K0E 1T0",
+        "lat": 44.7091885,
+        "lng": -75.5141005,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Physiotherapy - Val Caron",
+        "address": "110-2943 Highway 69 North, Val Caron, ON P3N 1N3",
+        "lat": 46.6080957,
+        "lng": -81.0074712,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy Downtown London",
+        "address": "382 Waterloo Street, London, ON N6B 2N8",
+        "lat": 42.9850637,
+        "lng": -81.2413736,
+        "rating": 4.0
+    },
+    {
+        "name": "Renew Physiotherapy",
+        "address": "221 Talbot Street West, Leamington, ON N8H 1N8",
+        "lat": 42.0495599,
+        "lng": -82.6143817,
+        "rating": 4.0
+    },
+    {
+        "name": "Madawaska Valley Physiotherapy",
+        "address": "21 St. Francis Memorial Drive, PO Box 841, Barry's Bay, ON K0J 1B0",
+        "lat": 45.4829245,
+        "lng": -77.6938611,
+        "rating": 4.0
+    },
+    {
+        "name": "MapleCare Physiotherapy Clinic",
+        "address": "48 Colonnade Road, Ottawa, ON K2E 7J6",
+        "lat": 45.3443157,
+        "lng": -75.7161507,
+        "rating": 4.0
+    },
+    {
+        "name": "Ottawa & District Physiotherapy Clinic",
+        "address": "1335 Carling Ave., Suite 300, Ottawa, ON K2P 0Z8",
+        "lat": 45.3857824,
+        "lng": -75.7360608,
+        "rating": 4.0
+    },
+    {
+        "name": "Physiothérapie Plantagenet Physiotherapy",
+        "address": "160 Jessup Falls, PO Box 302, Plantagenet, ON K0B 1L0",
+        "lat": 45.5402268,
+        "lng": -74.9967284,
+        "rating": 4.0
+    },
+    {
+        "name": "Pro Physio & Sport Medicine Centres Greenbank",
+        "address": "104-139 Greenbank Road, Ottawa, ON K2H 9A5",
+        "lat": 45.3354282,
+        "lng": -75.7848004,
+        "rating": 4.0
+    },
+    {
+        "name": "Pro Physio & Sport Medicine Centres Bank",
+        "address": "1695 Bank Street, Ottawa, ON K1V 7Z3",
+        "lat": 45.375376,
+        "lng": -75.6654674,
+        "rating": 4.0
+    },
+    {
+        "name": "West Physio",
+        "address": "119 Langstaff Drive, Carp, ON K0A 1L0",
+        "lat": 45.3453569,
+        "lng": -76.0320258,
+        "rating": 4.0
+    },
+    {
+        "name": "Nova Care",
+        "address": "1600 Dease Street, Thunder Bay, ON P7C 5H4",
+        "lat": 48.390069,
+        "lng": -89.2536883,
+        "rating": 4.0
+    },
+    {
+        "name": "Physiotherapy III Ltd.",
+        "address": "318383 Grey Rd 1, Owen Sound, ON N4K 5N4",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Physiotherapy III Ltd. - Port Elgin",
+        "address": "553 Bricker Street, Port Elgin, ON N0H 2C4",
+        "lat": 44.4341159,
+        "lng": -81.3886907,
+        "rating": 4.0
+    },
+    {
+        "name": "Shyft The Physiotherapy Group",
+        "address": "22499 Jeffries Road, Komoka, ON N0L 1R0",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "St. Catharines Physiotherapy Centre",
+        "address": "4A-145 Carlton Street, St. Catharines, ON L2R 1R5",
+        "lat": 43.1699412,
+        "lng": -79.2564982,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Stratford Physiotherapy",
+        "address": "104-444 Douro Street, Stratford, ON N5A 0E6",
+        "lat": 43.3668416,
+        "lng": -80.9501893,
+        "rating": 4.0
+    },
+    {
+        "name": "Fortius Physiotherapy and Wellness Niagara",
+        "address": "1 & 2-3930 Montrose Road, Niagara Falls, ON L2H 3C9",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Hawkesbury Therapy",
+        "address": "208-1062 Ghislain Street, Hawkesbury, ON K6A 3B2",
+        "lat": 45.598675,
+        "lng": -74.6086697,
+        "rating": 4.0
+    },
+    {
+        "name": "Martel and Mitchell Rehabilitation",
+        "address": "760 Cassells Street, North Bay, ON P1B 4A4",
+        "lat": 46.3158105,
+        "lng": -79.461443,
+        "rating": 4.0
+    },
+    {
+        "name": "Movewell Rehabilitation Services",
+        "address": "25 Mill Street, Suite 201, Gananoque, ON K7G 2L5",
+        "lat": 44.3263239,
+        "lng": -76.1628389,
+        "rating": 4.0
+    },
+    {
+        "name": "Healthmax Physiotherapy – East York Inc.",
+        "address": "945 O'Connor Drive, Toronto, ON M4B 2S7",
+        "lat": 43.70799,
+        "lng": -79.31062,
+        "rating": 4.0
+    },
+    {
+        "name": "Ottawa Sport Medicine Centre",
+        "address": "1370 Clyde Avenue, Ottawa, ON K2G 3H8",
+        "lat": 45.359948,
+        "lng": -75.7397591,
+        "rating": 4.0
+    },
+    {
+        "name": "Brighton Sport and Wellness Centre",
+        "address": "92 Main Street, PO Box 610, Brighton, ON K0K 1H0",
+        "lat": 44.0414592,
+        "lng": -77.7408668,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Broadview Physiotherapy",
+        "address": "104-770 Broadview Avenue, Ottawa, ON K2A 3Z3",
+        "lat": 45.3776485,
+        "lng": -75.75518,
+        "rating": 4.0
+    },
+    {
+        "name": "Martel & Mitchell Physiotherapy - Powassan",
+        "address": "8 King Street, Powassan, ON P0H 1Z0",
+        "lat": 46.0812155,
+        "lng": -79.3592848,
+        "rating": 4.0
+    },
+    {
+        "name": "Napanee Physiotherapy and Rehabilitation",
+        "address": "8433 Lennox and Addington County Rd 2, Napanee, ON K7R 1B1",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Physio Casselman",
+        "address": "20 Industriel, Box 40, Casselman, ON K0A 1M0",
+        "lat": 45.3057111,
+        "lng": -75.0801293,
+        "rating": 4.0
+    },
+    {
+        "name": "PhysioNorth",
+        "address": "17 York River Drive, Lower Level, Bancroft, ON K0L 1C0",
+        "lat": 45.0822273,
+        "lng": -77.8615701,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy Capital Sport",
+        "address": "Unit A- 234 Laurier Avenue West, Ottawa, ON K1N 5X8",
+        "lat": 45.4208777,
+        "lng": -75.6901106,
+        "rating": 4.0
+    },
+    {
+        "name": "Pro Physio & Sport Medicine Centres Kanata Town",
+        "address": "117-150 Katimavik Road, Ottawa, ON K2L 2N2",
+        "lat": 45.3105062,
+        "lng": -75.8962325,
+        "rating": 4.0
+    },
+    {
+        "name": "Pro Physio & Sport Medicine Centres Navan",
+        "address": "2-3349 Navan Road, Navan, ON K1W 0K7",
+        "lat": 45.428191,
+        "lng": -75.5047869,
+        "rating": 4.0
+    },
+    {
+        "name": "Pro Physio & Sport Medicine Centres Merivale",
+        "address": "3-2 Woodfield Drive, Ottawa, ON K2G 3Y5",
+        "lat": 45.3335892,
+        "lng": -75.7474665,
+        "rating": 4.0
+    },
+    {
+        "name": "Pro Physio & Sport Medicine Centres Montreal Road",
+        "address": "108-150 Montreal Road, Ottawa, ON K1L 8H2",
+        "lat": 45.4466412,
+        "lng": -75.6295375,
+        "rating": 4.0
+    },
+    {
+        "name": "Pro Physio & Sport Medicine Centres Pro Plus",
+        "address": "3-3570 Strandherd Drive, Ottawa, ON K2J 5L4",
+        "lat": 45.2751185,
+        "lng": -75.7376278,
+        "rating": 4.0
+    },
+    {
+        "name": "Pro Physio & Sport Medicine Centres Ray Friel",
+        "address": "1585 Tenth Line Road, Ottawa, ON K1E 3E8",
+        "lat": 45.4707865,
+        "lng": -75.4924908,
+        "rating": 4.0
+    },
+    {
+        "name": "Pro Physio & Sport Medicine Centres Riverside Court",
+        "address": "2-3635 Rivergate Way, Ottawa, ON K1V 2A4",
+        "lat": 45.3451595,
+        "lng": -75.6922028,
+        "rating": 4.0
+    },
+    {
+        "name": "Shelburne Physiotherapy Centre",
+        "address": "C-730 Industrial Road, Shelburne, ON L9V 2Z4",
+        "lat": 44.0838592,
+        "lng": -80.1902659,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Trenton Physiotherapy",
+        "address": "160-241 RCAF Road, Trenton, ON K8V 5P8",
+        "lat": 44.1314815,
+        "lng": -77.5591907,
+        "rating": 4.0
+    },
+    {
+        "name": "Bayview Rehabilitation",
+        "address": "206-3333 Bayview Avenue, North York, ON M2K 1G4",
+        "lat": 43.7919,
+        "lng": -79.39281,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy Peterborough",
+        "address": "302-270 Charlotte Street, Peterborough, ON K9J 2V4",
+        "lat": 44.3033857,
+        "lng": -78.3246457,
+        "rating": 4.0
+    },
+    {
+        "name": "CBI Health Centre-New Liskeard Shepherdson",
+        "address": "421 Shepherdson Road, New Liskeard, ON P0J 1P0",
+        "lat": 47.4956233,
+        "lng": -79.6933292,
+        "rating": 4.0
+    },
+    {
+        "name": "Closing the Gap Healthcare Group - Campbellford",
+        "address": "119 Isabella Street, Campbellford, ON K0L 1L0",
+        "lat": 44.3120438,
+        "lng": -77.7914196,
+        "rating": 4.0
+    },
+    {
+        "name": "Closing the Gap Healthcare Group - Lindsay",
+        "address": "206-189 Kent Street West, Lindsay, ON K9V 5G6",
+        "lat": 44.3542842,
+        "lng": -78.7401085,
+        "rating": 4.0
+    },
+    {
+        "name": "Lakefield Physiotherapy & Foot Health Clinic",
+        "address": "2-150 Strickland Street, RR#4, Lakefield, ON K0L 2H0",
+        "lat": 44.4303859,
+        "lng": -78.2610412,
+        "rating": 4.0
+    },
+    {
+        "name": "Meridian Spine and Joint Physiotherapy",
+        "address": "203-1261 Beaverbrook Ave, London, ON N6H 0G6",
+        "lat": 42.9906621,
+        "lng": -81.2920286,
+        "rating": 4.0
+    },
+    {
+        "name": "Meridian Spine and Joint Physiotherapy - Carling",
+        "address": "124 Barker Street\\nCarling Heights Medical Centre, London, ON N5Y 1Y1",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Meridian Spine and Joint Physiotherapy - Mt. Brydges",
+        "address": "22262 Mill Road, Southwest Medical Health Centre, Mount Brydges, ON N0L 1W0",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Pickering Sports Medicine & Wellness Centre",
+        "address": "1867 Valley Farm Road, Pickering, ON L1V 3Y7",
+        "lat": 43.8392345,
+        "lng": -79.0814572,
+        "rating": 4.0
+    },
+    {
+        "name": "Physiotherapy Associates of Port Perry",
+        "address": "110-462 Paxton Street, Port Perry, ON L9L 1L9",
+        "lat": 44.1041095,
+        "lng": -78.953936,
+        "rating": 4.0
+    },
+    {
+        "name": "ELITE PHYSIOTHERAPY AND HEALTH CENTRE",
+        "address": "4-60 Brian Harrison Way, Scarborough, ON M1P 5J5",
+        "lat": 43.773726,
+        "lng": -79.2585135,
+        "rating": 4.0
+    },
+    {
+        "name": "PT Health - Trafalgar Physiotherapy",
+        "address": "401-1235 Trafalgar Road, Oakville, ON L6H 3P1",
+        "lat": 43.4675037,
+        "lng": -79.6904326,
+        "rating": 4.0
+    },
+    {
+        "name": "Closing the Gap Healthcare Group",
+        "address": "2810 Matheson Boulevard East, Suite 100, Mississauga, ON L4W 4X7",
+        "lat": 43.6654913,
+        "lng": -79.5954661,
+        "rating": 4.0
+    },
+    {
+        "name": "Glenwoods Rehab & Physiotherapy Clinic Inc.",
+        "address": "417 The Queensway South, Suite 204, Keswick, ON L4P 2C7",
+        "lat": 44.2161568,
+        "lng": -79.4642587,
+        "rating": 4.0
+    },
+    {
+        "name": "Joint Rehab",
+        "address": "1B & 1-9275 Markham Road, Markham, ON L6E 1A1",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Physiotherapy - Meadowvale",
+        "address": "101-6855 Meadowvale Town Centre Circle, Mississauga, ON L5N 2Y1",
+        "lat": 43.5840283,
+        "lng": -79.7583533,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy Maple",
+        "address": "12&13-2200 Rutherford Road, Maple, ON L4K 5V2",
+        "lat": 43.8369322,
+        "lng": -79.5073138,
+        "rating": 4.0
+    },
+    {
+        "name": "Luccisano Physiotherapy Professional Corporation",
+        "address": "4600 Highway 7, Suite 255, Woodbridge, ON L4L 4Y7",
+        "lat": 43.7837308,
+        "lng": -79.5761975,
+        "rating": 4.0
+    },
+    {
+        "name": "LifeMark Church Street",
+        "address": "377 Church Street, suite G-01, Markham, ON L6B 1A1",
+        "lat": 43.8847657,
+        "lng": -79.2329398,
+        "rating": 4.0
+    },
+    {
+        "name": "Meridian Active Joint Physiotherapy",
+        "address": "74 Front Street East, Strathroy, ON N7G 1Y7",
+        "lat": 42.9597362,
+        "lng": -81.6215834,
+        "rating": 4.0
+    },
+    {
+        "name": "CBI Health Centre-Mississauga Eglinton",
+        "address": "2300 Eglinton Avenue West, Suite G-05, Mississauga, ON L5M 2V8",
+        "lat": 43.558947,
+        "lng": -79.70626,
+        "rating": 4.0
+    },
+    {
+        "name": "Saint Elizabeth Rehab Health",
+        "address": "201-10830 Bayview Avenue, Richmond Hill, ON L4S 1L7",
+        "lat": 43.8950158,
+        "lng": -79.4202975,
+        "rating": 4.0
+    },
+    {
+        "name": "SPINEGroup",
+        "address": "1-7611 Pine Valley Drive, Vaughan, ON L4L 0A2",
+        "lat": 43.7821246,
+        "lng": -79.5724207,
+        "rating": 4.0
+    },
+    {
+        "name": "Telma Grant Physio & Sports Therapy",
+        "address": "1-234 King Street East, Bowmanville, ON L1C 1P5",
+        "lat": 43.9118083,
+        "lng": -78.6737784,
+        "rating": 4.0
+    },
+    {
+        "name": "Times Physiotherapy and Rehabilitation Centre",
+        "address": "304-550 Highway 7 East, Richmond Hill, ON L4B 3Z4",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Total Physiotherapy & Sports Injuries Centre",
+        "address": "2-329 McDonnel Street, Peterborough, ON K9H 2W9",
+        "lat": 44.309562,
+        "lng": -78.3217643,
+        "rating": 4.0
+    },
+    {
+        "name": "CBI Health - Cobourg West",
+        "address": "727 William Street, Cobourg, ON K9A 3A7",
+        "lat": 43.9677692,
+        "lng": -78.1878183,
+        "rating": 4.0
+    },
+    {
+        "name": "CBI Health - Port Hope",
+        "address": "125 Toronto Road, Port Hope, ON L1A 2S6",
+        "lat": 43.9580847,
+        "lng": -78.3196955,
+        "rating": 4.0
+    },
+    {
+        "name": "Charlton Physio and Wellness",
+        "address": "230 James Street South, 3rd Floor, Hamilton, ON L8P 3B3",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "MDR Clinics",
+        "address": "36-7920 Hurontario Street, Brampton, ON L6Y 0P7",
+        "lat": 43.664456,
+        "lng": -79.7314855,
+        "rating": 4.0
+    },
+    {
+        "name": "Achieva Health",
+        "address": "247 Franklin Street North, Kitchener, ON N2A 1Y5",
+        "lat": 43.4407241,
+        "lng": -80.4453649,
+        "rating": 4.0
+    },
+    {
+        "name": "Chalmers Physiotherapy",
+        "address": "208-328 Highway 7 East, Richmond Hill, ON L4B 3P7",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Work-Fit Georgetown",
+        "address": "1 Princess Anne Drive, Georgetown, ON L7G 2B8",
+        "lat": 43.6446052,
+        "lng": -79.9337253,
+        "rating": 4.0
+    },
+    {
+        "name": "Work-Fit Milton",
+        "address": "7030 Derry Road West, Milton, ON L9T 7H6",
+        "lat": 43.5240082,
+        "lng": -79.8424314,
+        "rating": 4.0
+    },
+    {
+        "name": "Work-Fit Oakville",
+        "address": "3001 Hospital Gate, Oakville, ON L6M 0L8",
+        "lat": 43.4517078,
+        "lng": -79.7648797,
+        "rating": 4.0
+    },
+    {
+        "name": "Focus Physiotherapy",
+        "address": "211-2338 Hurontario Street, Mississauga, ON L5B 1N1",
+        "lat": 43.5745428,
+        "lng": -79.6091584,
+        "rating": 4.0
+    },
+    {
+        "name": "Active Aging & Rehab",
+        "address": "1145 Bridge Street, Manotick, ON K4M 0G8",
+        "lat": 45.227466,
+        "lng": -75.6853905,
+        "rating": 4.0
+    },
+    {
+        "name": "ErinoakKids - Mississauga",
+        "address": "1230 Central Parkway West, Mississauga, ON L5C 0A5",
+        "lat": 43.566805,
+        "lng": -79.6629255,
+        "rating": 4.0
+    },
+    {
+        "name": "ErinoakKids - Brampton",
+        "address": "10145 McVean Drive, Brampton, ON L6P 4K7",
+        "lat": 43.8020469,
+        "lng": -79.7268739,
+        "rating": 4.0
+    },
+    {
+        "name": "One Kids Place",
+        "address": "400 McKeown Avenue, North Bay, ON P1B 0B2",
+        "lat": 46.3340792,
+        "lng": -79.4863158,
+        "rating": 4.0
+    },
+    {
+        "name": "John Salituri Physiotherapy",
+        "address": "116 Spring St, Sault Ste. Marie, ON P6A 3A1",
+        "lat": 46.5103145,
+        "lng": -84.3309069,
+        "rating": 4.0
+    },
+    {
+        "name": "Core Restore Inc.",
+        "address": "205467 County Road 109, Amaranth, ON L9W 0V1",
+        "lat": 43.9137562,
+        "lng": -80.1405461,
+        "rating": 4.0
+    },
+    {
+        "name": "Sport-Medic Physiotherapy Clinic",
+        "address": "106 Broadway, Orangeville, ON L9W 1J9",
+        "lat": 43.9197317,
+        "lng": -80.0945343,
+        "rating": 4.0
+    },
+    {
+        "name": "Brockville Physiotherapy and Sports Injuries",
+        "address": "40 King Street East, Brockville, ON K6V 1B1",
+        "lat": 44.5911783,
+        "lng": -75.6820054,
+        "rating": 4.0
+    },
+    {
+        "name": "Kingston Injury Management Centre",
+        "address": "1440 Princess Street, Kingston, ON K7N 2E5",
+        "lat": 44.2504058,
+        "lng": -76.5323972,
+        "rating": 4.0
+    },
+    {
+        "name": "Bayridge Physiotherapy",
+        "address": "7-775 Strand Boulevard, Kingston, ON K7P 2S7",
+        "lat": 44.2515102,
+        "lng": -76.5920262,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy Burlington Brant",
+        "address": "2015 Mount Forest Drive, Burlington, ON L7P 1H4",
+        "lat": 43.3469007,
+        "lng": -79.8282906,
+        "rating": 4.0
+    },
+    {
+        "name": "Stone Road Physiotherapy",
+        "address": "212-435 Stone Road West, Guelph, ON N1G 2X6",
+        "lat": 43.5181199,
+        "lng": -80.2385475,
+        "rating": 4.0
+    },
+    {
+        "name": "Innova Physio & Sports Rehab",
+        "address": "Kingfisher Square, 9-920 Upper Wentworth Street, Hamilton, ON L9A 5C5",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Advantage Physiotherapy Centre",
+        "address": "386 Gage Avenue, Kitchener, ON N2M 5C9",
+        "lat": 43.4448082,
+        "lng": -80.5209354,
+        "rating": 4.0
+    },
+    {
+        "name": "Whitby Physiotherapy and Sports Rehab",
+        "address": "198 Des Newman Boulevard, Whitby, ON L1P 1Y5",
+        "lat": 43.8800356,
+        "lng": -78.9789514,
+        "rating": 4.0
+    },
+    {
+        "name": "Group Health Centre",
+        "address": "240 McNabb Street, Sault Ste. Marie, ON P6B 1Y5",
+        "lat": 46.5219198,
+        "lng": -84.3155334,
+        "rating": 4.0
+    },
+    {
+        "name": "Thorold Medical Facilities Ltd.",
+        "address": "60 Albert Street West, Thorold, ON L2V 2G7",
+        "lat": 43.1248512,
+        "lng": -79.207164,
+        "rating": 4.0
+    },
+    {
+        "name": "Miss M. W. Seaver",
+        "address": "8-1121 Bellamy Road North, Scarborough, ON M1H 3B9",
+        "lat": 43.7775174,
+        "lng": -79.2428154,
+        "rating": 4.0
+    },
+    {
+        "name": "Albany Medical Clinic",
+        "address": "807 Broadview Avenue, Toronto, ON M4K 2P8",
+        "lat": 43.6779315,
+        "lng": -79.3581997,
+        "rating": 4.0
+    },
+    {
+        "name": "Physio Wellness (Finch) Clinic",
+        "address": "9-6620 Finch Avenue West, Toronto, ON M9V 5H7",
+        "lat": 43.7349996,
+        "lng": -79.6028452,
+        "rating": 4.0
+    },
+    {
+        "name": "High Park Physiotherapy & Sports Medicine Clinic",
+        "address": "2146 Bloor Street West, Toronto, ON M6S 1M8",
+        "lat": 43.6520975,
+        "lng": -79.4730151,
+        "rating": 4.0
+    },
+    {
+        "name": "Physio Wellness (Jane)",
+        "address": "202-909 Jane Street, Toronto, ON M6N 4C6",
+        "lat": 43.6776773,
+        "lng": -79.4957152,
+        "rating": 4.0
+    },
+    {
+        "name": "Hamilton Physio & Rehab",
+        "address": "207-200 James Street South, Hamilton, ON L8P 3A9",
+        "lat": 43.2505699,
+        "lng": -79.8720301,
+        "rating": 4.0
+    },
+    {
+        "name": "Queensway Physiotherapy Centre",
+        "address": "100-365 Evans Avenue, Etobicoke, ON M8Z 1K2",
+        "lat": 43.6163489,
+        "lng": -79.5210565,
+        "rating": 4.0
+    },
+    {
+        "name": "Eglinton-Bayview and Joints In Motion Inc.",
+        "address": "355 Eglinton Avenue East, Toronto, ON M4P 1M5",
+        "lat": 43.7090055,
+        "lng": -79.3859078,
+        "rating": 4.0
+    },
+    {
+        "name": "Tillsonburg Physiotherapy Clinic",
+        "address": "171 North Street East, Tillsonburg, ON N4G 1B8",
+        "lat": 42.8812277,
+        "lng": -80.7259571,
+        "rating": 4.0
+    },
+    {
+        "name": "Anders Physiotherapy",
+        "address": "1236 Lawrence Avenue East, North York, ON M3A 1B9",
+        "lat": 43.7412873,
+        "lng": -79.3195521,
+        "rating": 4.0
+    },
+    {
+        "name": "Coxwell Physiotherapy Centre",
+        "address": "201A-126 Wellington Street West, Aurora, ON L4G 2N9",
+        "lat": 43.9986769,
+        "lng": -79.4750033,
+        "rating": 4.0
+    },
+    {
+        "name": "Sam Shuqair Physiotherapy",
+        "address": "195 Harkness Street, Sarnia, ON N7T 3H2",
+        "lat": 42.9670603,
+        "lng": -82.3962764,
+        "rating": 4.0
+    },
+    {
+        "name": "Lifemark Physiotherapy Stoney Creek",
+        "address": "42 King Street East, Stoney Creek, ON L8G 1K1",
+        "lat": 43.2163838,
+        "lng": -79.7561324,
+        "rating": 4.0
+    },
+    {
+        "name": "Oakville Physiotherapy Centre",
+        "address": "106-1060 Speers Road, Oakville, ON L6L 2X4",
+        "lat": 43.4313431,
+        "lng": -79.703666,
+        "rating": 4.0
+    },
+    {
+        "name": "York Physiotherapy and Rehabilitation Centre",
+        "address": "977 Eglinton Avenue West, Toronto, ON M6C 2C4",
+        "lat": 43.6999662,
+        "lng": -79.4296618,
+        "rating": 4.0
+    },
+    {
+        "name": "Lindsay Physiotherapy Services",
+        "address": "86 Angeline Street South, Suite 105, Lindsay, ON K9V 6C5",
+        "lat": 44.3454955,
+        "lng": -78.7478245,
+        "rating": 4.0
+    },
+    {
+        "name": "Barraco Physiotherapy and Wellness",
+        "address": "3-185 Erie Street South, Leamington, ON N8H 3B9",
+        "lat": 42.0328547,
+        "lng": -82.6011672,
+        "rating": 4.0
+    },
+    {
+        "name": "Clarkson Sports and Physiotherapy",
+        "address": "1400 Lakeshore Road West, Mississauga, ON L5J 1J1",
+        "lat": 43.524596,
+        "lng": -79.6148659,
+        "rating": 4.0
+    },
+    {
+        "name": "Joint Rehab",
+        "address": "13-6633 Highway 7, Markham, ON L3P 7P2",
+        "lat": 43.8786035,
+        "lng": -79.2368507,
+        "rating": 4.0
+    },
+    {
+        "name": "ErinoakKids - Brampton",
+        "address": "224 Centennial Road, Units 8-11, Orangeville, ON L9W 5K2",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Oxford County Community Health Centre",
+        "address": "35 Metcalf Street, Woodstock, ON N4S 3E6",
+        "lat": 43.1290461,
+        "lng": -80.7565435,
+        "rating": 4.0
+    },
+    {
+        "name": "Centre de Santé Univi Health Centre",
+        "address": "44 St-Christophe Street, Noelville, ON P0M 2N0",
+        "lat": 46.1359908,
+        "lng": -80.4276942,
+        "rating": 4.0
+    },
+    {
+        "name": "Winchester District Memorial Hospital-Embrun Region",
+        "address": "738 Notre Dame Street, Embrun, ON K0A 1W1",
+        "lat": 45.2669467,
+        "lng": -75.3038073,
+        "rating": 4.0
+    },
+    {
+        "name": "Glengarry Memorial Hospital",
+        "address": "20260 County Road 43, Alexandria, ON K0C 1A0",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Winchester District Memorial Hospital-Winchester Region",
+        "address": "566 Louise Street, Winchester, ON K0C 2K0",
+        "lat": 45.0882574,
+        "lng": -75.3542849,
+        "rating": 4.0
+    },
+    {
+        "name": "Kemptville District Hospital",
+        "address": "2675 Concession Road, Kemptville, ON K0G 1J0",
+        "lat": 45.0091204,
+        "lng": -75.6434722,
+        "rating": 4.0
+    },
+    {
+        "name": "Deep River and District Hospital",
+        "address": "117 Banting Drive, Deep River, ON K0J 1P0",
+        "lat": 46.091008,
+        "lng": -77.4750419,
+        "rating": 4.0
+    },
+    {
+        "name": "Haliburton Highlands Health Services Corporation",
+        "address": "7199 Gelert Road, Haliburton, ON K0M 1S0",
+        "lat": 45.038517,
+        "lng": -78.5294869,
+        "rating": 4.0
+    },
+    {
+        "name": "The Ottawa Hospital (Riverside Rehabilitation Centre)",
+        "address": "1967 Riverside Drive, \\nMailbox 28, Ottawa, ON K1S 0L8",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Perth & Smiths Falls District Hospital",
+        "address": "60 Cornelia Street West, Smiths Falls, ON K7A 2H9",
+        "lat": 44.907069,
+        "lng": -76.0265832,
+        "rating": 4.0
+    },
+    {
+        "name": "Carleton Place & District Memorial Hospital",
+        "address": "211 Lake Avenue East, Carleton Place, ON K7C 1J4",
+        "lat": 45.1412055,
+        "lng": -76.1366282,
+        "rating": 4.0
+    },
+    {
+        "name": "Arnprior Regional Health",
+        "address": "350 John Street North, Arnprior, ON K7S 2P6",
+        "lat": 45.4411741,
+        "lng": -76.353038,
+        "rating": 4.0
+    },
+    {
+        "name": "Renfrew Victoria Hospital",
+        "address": "499 Raglan Street, North, Renfrew, ON K7V 1P6",
+        "lat": 45.4825484,
+        "lng": -76.6972468,
+        "rating": 4.0
+    },
+    {
+        "name": "Brockville General Hospital",
+        "address": "42 Garden Street, Brockville, ON K7V 2C3",
+        "lat": 44.5932364,
+        "lng": -75.6847011,
+        "rating": 4.0
+    },
+    {
+        "name": "Pembroke Regional Hospital",
+        "address": "705 MacKay Street, Pembroke, ON K8A 1G8",
+        "lat": 45.8147316,
+        "lng": -77.1070475,
+        "rating": 4.0
+    },
+    {
+        "name": "Niagara Health System - Douglas Memorial Hospital",
+        "address": "230 Bertie Street, Fort Erie, ON L2A 1Z2",
+        "lat": 42.911764,
+        "lng": -78.9242347,
+        "rating": 4.0
+    },
+    {
+        "name": "Orillia Soldiers Memorial Hospital",
+        "address": "170 Colborne Street West, Orillia, ON L3V 2Z3",
+        "lat": 44.6049107,
+        "lng": -79.4257984,
+        "rating": 4.0
+    },
+    {
+        "name": "Southlake Health",
+        "address": "596 Davis Drive, Newmarket, ON L3Y 2P9",
+        "lat": 44.0602821,
+        "lng": -79.4516772,
+        "rating": 4.0
+    },
+    {
+        "name": "Stevenson Memorial Hospital",
+        "address": "200 Fletcher Crescent, Alliston, ON L9R 1W7",
+        "lat": 44.1554289,
+        "lng": -79.8748688,
+        "rating": 4.0
+    },
+    {
+        "name": "Unity Health Toronto",
+        "address": "30 The Queensway, Toronto, ON M6R 1B5",
+        "lat": 43.6404429,
+        "lng": -79.4501518,
+        "rating": 4.0
+    },
+    {
+        "name": "North Wellington Health Care Corporation - Palmerston & District Hospital",
+        "address": "500 Whites Road, Palmerston, ON N0G 2P0",
+        "lat": 43.838878,
+        "lng": -80.8430273,
+        "rating": 4.0
+    },
+    {
+        "name": "South Bruce Grey Health Centre-Walkerton Site",
+        "address": "21 McGivern Street, Box 1300, Walkerton, ON N0G 2V0",
+        "lat": 44.1221749,
+        "lng": -81.153141,
+        "rating": 4.0
+    },
+    {
+        "name": "Wingham and District Hospital",
+        "address": "270 Carling Terrace, Wingham, ON N0G 2W0",
+        "lat": 43.8848634,
+        "lng": -81.3066958,
+        "rating": 4.0
+    },
+    {
+        "name": "Huron Perth Healthcare Alliance - Seaforth Site",
+        "address": "24 Centennial Drive, Seaforth, ON N0K 1W0",
+        "lat": 43.5518207,
+        "lng": -81.3841562,
+        "rating": 4.0
+    },
+    {
+        "name": "Four Counties Health Services",
+        "address": "1824 Concession Drive, RR#3, Newbury, ON N0L 1Z0",
+        "lat": 42.6833042,
+        "lng": -81.7890861,
+        "rating": 4.0
+    },
+    {
+        "name": "St. Joseph's Health Centre-Guelph",
+        "address": "100 Westmount Road, Guelph, ON N1H 5H8",
+        "lat": 43.5495796,
+        "lng": -80.2720279,
+        "rating": 4.0
+    },
+    {
+        "name": "Groves Memorial Community Hospital",
+        "address": "235 Union Street East, Fergus, ON N1M 1W3",
+        "lat": 43.7082804,
+        "lng": -80.3689271,
+        "rating": 4.0
+    },
+    {
+        "name": "Grand River Hospital",
+        "address": "3570 King Street East, Kitchener, ON N2A 2W1",
+        "lat": 43.4254897,
+        "lng": -80.4116269,
+        "rating": 4.0
+    },
+    {
+        "name": "South Bruce Grey Health Centre-Kincardine Site",
+        "address": "43 Queen Street, Kincardine, ON N2Z 1G6",
+        "lat": 44.1884608,
+        "lng": -81.6250412,
+        "rating": 4.0
+    },
+    {
+        "name": "Woodstock Hospital",
+        "address": "310 Juliana Drive, Woodstock, ON N4V 0A4",
+        "lat": 43.1063557,
+        "lng": -80.7537104,
+        "rating": 4.0
+    },
+    {
+        "name": "Huron Perth Healthcare Alliance - St. Mary's Memorial Hospital",
+        "address": "267 Queen Street West, St. Marys, ON N4X 1B6",
+        "lat": 43.2592343,
+        "lng": -81.1516319,
+        "rating": 4.0
+    },
+    {
+        "name": "Alexandra Marine & General Hospital",
+        "address": "120 Napier Street, Goderich, ON N7A 1W5",
+        "lat": 43.7498792,
+        "lng": -81.7058225,
+        "rating": 4.0
+    },
+    {
+        "name": "Strathroy Middlesex General Hospital",
+        "address": "395 Carrie Street, Strathroy, ON N7G 3J4",
+        "lat": 42.9610708,
+        "lng": -81.6336776,
+        "rating": 4.0
+    },
+    {
+        "name": "Hôpital de Mattawa Hospital",
+        "address": "217 Turcotte Park Road, Mattawa, ON P0H 1V0",
+        "lat": 46.3108083,
+        "lng": -78.713627,
+        "rating": 4.0
+    },
+    {
+        "name": "Hôpital Notre Dame Hospital",
+        "address": "1405 Edward Street, Hearst, ON P0L 1N0",
+        "lat": 49.6854829,
+        "lng": -83.6791823,
+        "rating": 4.0
+    }
+]

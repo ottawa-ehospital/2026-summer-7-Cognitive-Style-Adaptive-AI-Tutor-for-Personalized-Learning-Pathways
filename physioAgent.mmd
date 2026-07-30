@@ -1,0 +1,22 @@
+---
+title: .\physioAgent.py
+---
+classDiagram
+    class HealthcareOption {
+        + str name
+        + str address
+        + Optional[float] rating
+        + bool is_virtual
+        + Optional[float] distance_km
+    }
+
+    class HealthcareMatchResponse {
+        + str explanation
+        + List[HealthcareOption] options
+    }
+
+    HealthcareOption --|> pydantic.BaseModel
+
+    HealthcareMatchResponse --|> pydantic.BaseModel
+
+    HealthcareMatchResponse *-- HealthcareOption

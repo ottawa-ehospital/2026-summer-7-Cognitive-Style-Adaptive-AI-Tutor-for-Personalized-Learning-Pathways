@@ -1,0 +1,562 @@
+[
+  {
+    "firstName": "Robin",
+    "lastName": "Alter",
+    "prefferedName": "Robin",
+    "streetNumber": "1",
+    "streetName": "Promenade Circle",
+    "unit": "The Promenade; Suite 301A",
+    "city": "Thornhill",
+    "province": "Ontario",
+    "postalCode": "L4J 4P8",
+    "phone": "905-709-2343",
+    "email": "robinalter@sympatico.ca",
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Irwin Frederick",
+    "lastName": "Altrows",
+    "prefferedName": "Irwin",
+    "streetNumber": "419",
+    "streetName": "Earl Street",
+    "unit": "",
+    "city": "Kingston",
+    "province": "Ontario",
+    "postalCode": "K7L 2J9",
+    "phone": "613-217-8167",
+    "email": "Irwin.Altrows@queensu.ca",
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Jean-Pierre",
+    "lastName": "Bergevin",
+    "prefferedName": "Jean-Pierre",
+    "streetNumber": "60",
+    "streetName": "9th Street",
+    "unit": "Université de Hearst; P.O.BOX 580",
+    "city": "Hearst",
+    "province": "Ontario",
+    "postalCode": "P0L 1N0",
+    "phone": "705-372-1781x243",
+    "email": "jean-pierre_bergevin@uhearst.ca",
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Venera",
+    "lastName": "Bruto",
+    "prefferedName": "Venera C.",
+    "streetNumber": "112",
+    "streetName": "Elizabeth St.",
+    "unit": "5; Box 203",
+    "city": "Toronto",
+    "province": "Ontario",
+    "postalCode": "M5G 1P5",
+    "phone": "(647) 767-6338",
+    "email": null,
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Mary Susan",
+    "lastName": "Crawford",
+    "prefferedName": "Mary Susan",
+    "streetNumber": "385436",
+    "streetName": "20th Side Road",
+    "unit": "",
+    "city": "Amaranth",
+    "province": "Ontario",
+    "postalCode": "L9W5L5",
+    "phone": "519 925 1022",
+    "email": "crawfordmarysue@gmail.com",
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Paul Allan",
+    "lastName": "Derry",
+    "prefferedName": "Paul",
+    "streetNumber": "151 B",
+    "streetName": "York St.",
+    "unit": "",
+    "city": "London",
+    "province": "Ontario",
+    "postalCode": "N6A 1A8",
+    "phone": "519-777-6832",
+    "email": "pderry3@gmail.com",
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Gloria (Roberts-Fiati)",
+    "lastName": "Fiati",
+    "prefferedName": "Gloria",
+    "streetNumber": "10",
+    "streetName": "Milner Business Court",
+    "unit": "Suite 300",
+    "city": "Scarborough",
+    "province": "Ontario",
+    "postalCode": "M1B3C6",
+    "phone": "6479998238",
+    "email": "gfiati@hotmail.com",
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Barbara",
+    "lastName": "Fidler",
+    "prefferedName": "Barbara",
+    "streetNumber": "1709",
+    "streetName": "Bathurst Street",
+    "unit": "",
+    "city": "Toronto",
+    "province": "Ontario",
+    "postalCode": "M5P 3K2",
+    "phone": "416-481-2046",
+    "email": "drbarbarafidler@sympatico.ca",
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Carol",
+    "lastName": "Franklyn",
+    "prefferedName": "Carol",
+    "streetNumber": "663",
+    "streetName": "Caruso Drive",
+    "unit": "",
+    "city": "Windsor",
+    "province": "Ontario",
+    "postalCode": "N9G 2M7",
+    "phone": "519-972-7360",
+    "email": null,
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Louisa B",
+    "lastName": "Gembora",
+    "prefferedName": "Louisa B",
+    "streetNumber": "95",
+    "streetName": "Arcade Crescent",
+    "unit": "",
+    "city": "Hamilton",
+    "province": "Ontario",
+    "postalCode": "L9C 3J1",
+    "phone": "905 383 9908",
+    "email": null,
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Rick",
+    "lastName": "Graff",
+    "prefferedName": "Rick",
+    "streetNumber": "163",
+    "streetName": "Briarhill Drive",
+    "unit": "",
+    "city": "Stratford",
+    "province": "Ontario",
+    "postalCode": "N5A 6N6",
+    "phone": "519-271-5746",
+    "email": "rickgraff@rogers.com",
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Ross Eric",
+    "lastName": "Gray",
+    "prefferedName": "Ross",
+    "streetNumber": "25",
+    "streetName": "Gradwell Drive",
+    "unit": "",
+    "city": "Toronto",
+    "province": "Ontario",
+    "postalCode": "M1M 2N1",
+    "phone": "416-951-8782",
+    "email": "dr.rossgray@gmail.com",
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "R. Karl",
+    "lastName": "Hanson",
+    "prefferedName": "Karl",
+    "streetNumber": "1125",
+    "streetName": "Colonel By Drive",
+    "unit": "Psychology Department Carleton University; B550 Loeb Building",
+    "city": "Ottawa",
+    "province": "Ontario",
+    "postalCode": "K1S 5B6",
+    "phone": "613-619-0817",
+    "email": "rkarlhanson@gmail.com",
+    "insuranceAccepted": ["blue cross", "canada life", "green shield", "manulife", "sun life", "desjardins"],
+    "disciplinaryNotes": ""
+  },
+  {
+    "firstName": "Carol Linda",
+    "lastName": "Heusser",
+    "prefferedName": "Carol",
+    "streetNumber": "268",
+    "streetName": "Mill St N",
+    "unit": "",
+    "city": "Brampton",
+    "province": "Ontario",
+    "postalCode": "L6V 1P5",
+    "phone": "905-457-6525",
+    "email": "drheusser@bramptonpsychologists.com",
+    "insuranceAccepted": [""],
+    "disciplinaryNotes": ""
+  },
+  {
+    "corporationName": "Alan Gelmych Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "1496 Wellington St. East. Suite 200 Sault Ste. Marie, Ontario, P6A 2R1",
+    "phone": "705-253-6392",
+    "email": "gelmych@shaw.ca"
+  },
+  {
+    "corporationName": "Alan Lawrence Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "6 Bellevue Ave.. London, Ontario, N6C 4A5",
+    "phone": "519-872-1033",
+    "email": "alanlawrence@bell.net"
+  },
+  {
+    "corporationName": "Alina Kaminska Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "115 LASCELLES BLVD.. Toronto, Ontario, M5P2E5",
+    "phone": "4164870070",
+    "email": "akaminska@neweq.com"
+  },
+  {
+    "corporationName": "Alter Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Barbara J. Dydyk Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Bob Smith Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "332 Ninth Ave South. Kenora, Ontario, P9N 2J3",
+    "phone": "807-407-2864",
+    "email": "bobsmith@kmts.ca"
+  },
+  {
+    "corporationName": "Breiter Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "C.M. Hansen Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "1255b Reid Street. Suite #5B Richmond Hill, Ontario, L4B 1E9",
+    "phone": "905-472-5842",
+    "email": "doctorchristinehanse@outlook.co"
+  },
+  {
+    "corporationName": "Caldwell Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "5 Raleigh Street. Chatham, Ontario, N7M 2M6",
+    "phone": "519-355-0282",
+    "email": "caldwell@mnsi.net"
+  },
+  {
+    "corporationName": "Cancelliere Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "156 Sheppard Avenue West. Toronto, Ontario, M2N 1M8",
+    "phone": "6472679246",
+    "email": "dr@cancelliere.ca"
+  },
+  {
+    "corporationName": "Carol M. Franklyn Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Chesnie Cooper Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Clavier Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Dan Dalton Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Dana Anderson Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "PO Box 7161. Suite Stn Main Innisfil, Ontario, L9S 1A6",
+    "phone": "705-728-7404",
+    "email": "simcoepsychology@gmail.com"
+  },
+  {
+    "corporationName": "Deborah K. Fitzpatrick Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "784 Dunbar Rd.. Kitchener, Ontario, N2M2X8",
+    "phone": "519-741-1718",
+    "email": "drfitzpatrick.acctg@hushmail.com"
+  },
+  {
+    "corporationName": "Denisoff Farvolden Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Donald Young Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Elisabeth Bruss Saunders Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Francisco Barrera Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "George Nicholl Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "31 Armstrong St.. Erin, Ontario, N0B1T0",
+    "phone": "226 501 5159",
+    "email": "gnicholl0814@gmail.com"
+  },
+  {
+    "corporationName": "Goodfield Mor Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Herbert Kaye Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "J. Douglas Salmon Jr. Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "John Meissner Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Laurence R. Hunt Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "MacDonald & Bryant Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Marlin Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "McBride Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "P.O. Box 2019 20 Eglinton Avenue West. Suite 1007 Toronto, Ontario, M4R 1K8",
+    "phone": "416-570-5050",
+    "email": "mcbride@citcassociates.com"
+  },
+  {
+    "corporationName": "Michael Lee Zwiers Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Mills Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Milton Blake Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Peter Waxer Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Pilowsky Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "4905 Dundas Street West. Etobicoke, Ontario, M9A 1B2",
+    "phone": "416-239-9042",
+    "email": "info@pilowsky.com"
+  },
+  {
+    "corporationName": "R. Lindal Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "PO Box 2010: RPO Port Hope. Port Hope, Ontario, L1A 3H6",
+    "phone": "905-396-2052",
+    "email": "dr.rick@thepurpose.ca"
+  },
+  {
+    "corporationName": "R.K. Ratti Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "45 Boustead Avenue. Toronto, Ontario, M6R 1Y7",
+    "phone": "416-532-1075",
+    "email": "dr.rratti@gmail.com"
+  },
+  {
+    "corporationName": "Reist Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "S. A. Clyne Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "S. Wiseman Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "557 Christie Street. Toronto, Ontario, M6G 3E4",
+    "phone": "416-399-2212",
+    "email": "sandywis@gmail.com"
+  },
+  {
+    "corporationName": "S.R. Swallow Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Sara Aharon Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Scher Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "50 Thornbrook Court. Thornhill, Ontario, L4J 7X4",
+    "phone": "416-315-1903",
+    "email": "hal.brian@rogers.com"
+  },
+  {
+    "corporationName": "Shelley Gorman Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Shemain Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "4 Old Cottage Place. Kitchener, Ontario, N2K4K2",
+    "phone": "519-888-1999",
+    "email": "rebecca@drshemain.com"
+  },
+  {
+    "corporationName": "Susan Beckett Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "T. Murphy Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "311 Commercial Street. Suite 108 Milton, Ontario, L9T 3Z9",
+    "phone": "905-878-9665",
+    "email": "tmurphy@tmurphy.com"
+  },
+  {
+    "corporationName": "Tim Smith Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Valley Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Wendy C. Chan Psychology Professional Corporation",
+    "preferredName": "",
+    "address": null,
+    "phone": null,
+    "email": null
+  },
+  {
+    "corporationName": "Y. Labelle Psychology Professional Corporation",
+    "preferredName": "",
+    "address": "150 Isabella Street. Suite 603 Ottawa, Ontario, K1S 1V7",
+    "phone": "613-234-2586",
+    "email": "ylabelle@psychologistottawa.ca"
+  }
+]

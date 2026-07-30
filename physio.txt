@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Downtown Physiotherapy Hub",
+        "address": "123 Sparks St, Ottawa, ON",
+        "lat": 45.4221,
+        "lng": -75.6994,
+        "rating": 4.8
+    },
+    {
+        "name": "ByWard Market Chiropractic & Physio",
+        "address": "45 Clarence St, Ottawa, ON",
+        "lat": 45.4285,
+        "lng": -75.6912,
+        "rating": 4.6
+    },
+    {
+        "name": "Rideau Health Professionals",
+        "address": "300 Rideau St, Ottawa, ON",
+        "lat": 45.4292,
+        "lng": -75.6854,
+        "rating": 4.9
+    }
+]

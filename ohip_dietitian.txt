@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Ontario Health atHome",
+    "address": "Province-wide Virtual/Home Services",
+    "lat": 45.4248,
+    "lng": -75.6994,
+    "rating": 4.3,
+    "is_virtual": true,
+    "notes": "Offers individual counseling with a registered dietitian. You need a referral from your healthcare team. OHIP covers this service if you are eligible."
+  },
+  {
+    "name": "Lakeridge Health Ajax Pickering – Outpatient Registered Dietitian Counseling",
+    "address": "580 Harwood Ave S, Ajax, ON L1S 2J4",
+    "lat": 43.8436,
+    "lng": -79.0208,
+    "rating": 4.2,
+    "is_virtual": false,
+    "notes": "Offers individual counseling with a registered dietitian. You need a referral from a doctor. OHIP covers this service."
+  },
+  {
+    "name": "Diabetes Education Programs",
+    "address": "Central East Region / Online Intake",
+    "lat": 43.8975,
+    "lng": -78.8636,
+    "rating": 4.4,
+    "is_virtual": true,
+    "notes": "Requires a completed member healthcare team referral form. OHIP/Publicly funded."
+  },
+  {
+    "name": "Carea Community Health Centre (Oshawa)",
+    "address": "115 Grassmere Ave, Oshawa, ON L1H 2C3",
+    "lat": 43.8821,
+    "lng": -78.8523,
+    "rating": 4.5,
+    "is_virtual": false,
+    "notes": "Offers individual counselling for nutritional needs (cholesterol, blood pressure, etc.). No referral needed unless you have diabetes. OHIP covers this service."
+  },
+  {
+    "name": "Carea Community Health Centre (Pickering)",
+    "address": "1450 Kingston Rd, Pickering, ON L1V 1C1",
+    "lat": 43.8398,
+    "lng": -79.0911,
+    "rating": 4.4,
+    "is_virtual": false,
+    "notes": "Offers individual counselling for nutritional needs. No referral needed unless you have diabetes. OHIP covers this service."
+  },
+  {
+    "name": "Ontario 811",
+    "address": "Province-wide Telehealth Service",
+    "lat": 45.4248,
+    "lng": -75.6994,
+    "rating": 4.6,
+    "is_virtual": true,
+    "notes": "Offers free individual counselling with a registered dietitian. No fee or referral required."
+  }
+]
