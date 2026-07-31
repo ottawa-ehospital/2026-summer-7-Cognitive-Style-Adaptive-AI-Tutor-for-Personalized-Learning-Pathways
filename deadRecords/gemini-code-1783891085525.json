@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Osteo Rehab Clinic",
+        "address": "208 - 2120 North Park Drive, Brampton, ON L6S 0C9",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Workplace Safety & Insurance Board",
+        "address": "200 Front Street West, Toronto, ON M5V 3J1",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Maple Park Lodge",
+        "address": "6 Hagev Ave., Fort Erie, ON L2A 1W3",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Miltowne Physiotherapy",
+        "address": "1E-1010 Kennedy Circle, Milton, ON L9T 0J9",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "ParaMed Home Health Care",
+        "address": "708 - 480 University Ave, Toronto, ON M5G 1V2",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Leaps & Bounds: Performance Rehabilitation",
+        "address": "3 - 2015 Kingsridge Dr., Oakville, ON L6M 4Y7",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Zenula Health",
+        "address": "102 - 274 Dundas Streen E, Belleville, ON K8N 1E6",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Venvi Leaside",
+        "address": "10 - 14 William Morgan drive, East York, ON M4H 1E7",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Renfrew Chiropractic and Rehabilitation Centre",
+        "address": "1 Ma-Te-Way Park Dr. Unit 254, Renfrew, ON K7V 4J4",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    },
+    {
+        "name": "Lucks Yard Clinic",
+        "address": "Portsmouth Rd, Milford, GU85HZ",
+        "lat": 0.0,
+        "lng": 0.0,
+        "rating": 4.0
+    }
+]

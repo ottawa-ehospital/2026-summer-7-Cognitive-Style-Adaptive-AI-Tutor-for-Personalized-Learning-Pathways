@@ -1,0 +1,514 @@
+[
+  {
+    "name": "Robin Alter",
+    "address": "1 Promenade Circle The Promenade; Suite 301A Thornhill, Ontario L4J 4P8",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Irwin Frederick Altrows",
+    "address": "419 Earl Street Kingston, Ontario K7L 2J9",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Jean-Pierre Bergevin",
+    "address": "60 9th Street Université de Hearst; P.O.BOX 580 Hearst, Ontario P0L 1N0",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Venera Bruto",
+    "address": "112 Elizabeth St. 5; Box 203 Toronto, Ontario M5G 1P5",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Mary Susan Crawford",
+    "address": "385436 20th Side Road Amaranth, Ontario L9W5L5",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Paul Allan Derry",
+    "address": "151 B York St. London, Ontario N6A 1A8",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Gloria (Roberts-Fiati) Fiati",
+    "address": "10 Milner Business Court Suite 300 Scarborough, Ontario M1B3C6",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Barbara Fidler",
+    "address": "1709 Bathurst Street Toronto, Ontario M5P 3K2",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Carol Franklyn",
+    "address": "663 Caruso Drive Windsor, Ontario N9G 2M7",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Louisa B Gembora",
+    "address": "95 Arcade Crescent Hamilton, Ontario L9C 3J1",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Rick Graff",
+    "address": "163 Briarhill Drive Stratford, Ontario N5A 6N6",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Ross Eric Gray",
+    "address": "25 Gradwell Drive Toronto, Ontario M1M 2N1",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "R. Karl Hanson",
+    "address": "1125 Colonel By Drive Psychology Department Carleton University; B550 Loeb Building Ottawa, Ontario K1S 5B6",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Carol Linda Heusser",
+    "address": "268 Mill St N Brampton, Ontario L6V 1P5",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Alan Gelmych Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Alan Lawrence Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Alina Kaminska Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Alter Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Barbara J. Dydyk Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Bob Smith Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Breiter Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "C.M. Hansen Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Caldwell Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Cancelliere Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Carol M. Franklyn Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Chesnie Cooper Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Clavier Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Dan Dalton Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Dana Anderson Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Deborah K. Fitzpatrick Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Denisoff Farvolden Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Donald Young Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Elisabeth Bruss Saunders Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Francisco Barrera Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "George Nicholl Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Goodfield Mor Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Herbert Kaye Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "J. Douglas Salmon Jr. Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "John Meissner Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Laurence R. Hunt Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "MacDonald & Bryant Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Marlin Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "McBride Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Michael Lee Zwiers Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Mills Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Milton Blake Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Peter Waxer Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Pilowsky Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "R. Lindal Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "R.K. Ratti Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Reist Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "S. A. Clyne Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "S. Wiseman Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "S.R. Swallow Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Sara Aharon Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Scher Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Shelley Gorman Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Shemain Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Susan Beckett Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "T. Murphy Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Tim Smith Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Valley Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Wendy C. Chan Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  },
+  {
+    "name": "Y. Labelle Psychology Professional Corporation",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "rating": null,
+    "is_virtual": false
+  }
+]

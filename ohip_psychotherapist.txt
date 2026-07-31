@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Body Brave",
+    "address": "688 Queensdale Ave East, Unit 3, Hamilton, ON L8V 1M1",
+    "lat": 43.2325,
+    "lng": -79.8431,
+    "rating": 4.8,
+    "is_virtual": true
+  },
+  {
+    "name": "EatRight Ontario (ERO)",
+    "address": "Online Province-Wide / Helpline Service",
+    "lat": 45.4248,
+    "lng": -75.6994,
+    "rating": 4.5,
+    "is_virtual": true
+  },
+  {
+    "name": "National Eating Disorder Information Centre (NEDIC)",
+    "address": "200 Elizabeth St, Toronto, ON M5G 2C4",
+    "lat": 43.6591,
+    "lng": -79.3879,
+    "rating": 4.6,
+    "is_virtual": true
+  },
+  {
+    "name": "Counselling Connect",
+    "address": "Available in Ottawa and surrounding areas via Phone/Video",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "rating": 4.9,
+    "is_virtual": true
+  },
+  {
+    "name": "Anxiety Canada",
+    "address": "Online Resources & MindShift CBT App",
+    "lat": 45.4248,
+    "lng": -75.6994,
+    "rating": 4.7,
+    "is_virtual": true
+  },
+  {
+    "name": "Ontario Structured Psychotherapy Program (East Region - The Royal Ottawa)",
+    "address": "1145 Carling Ave, Ottawa, ON K1Z 7K4",
+    "lat": 45.3856,
+    "lng": -75.7412,
+    "rating": 4.4,
+    "is_virtual": true
+  }
+]
